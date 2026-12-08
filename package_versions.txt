@@ -103,6 +103,7 @@ ffmpeg-libswresample                   8.1.4-r0          apk
 ffmpeg-libswscale                      8.1.4-r0          apk                            
 fftw-double-libs                       3.3.11-r0         apk                            
 files_downloadlimit                    5.3.0-dev.0       npm                            
+files_lock                             35.0.0-dev.0      npm                            
 files_pdfviewer                        8.0.0-dev.0       npm                            
 findutils                              4.10.0-r1         apk                            
 firebase/php-jwt                       v7.0.5            php-composer                   
@@ -427,7 +428,7 @@ spomky-labs/base64url                  v2.0.4            php-composer
 spomky-labs/cbor-php                   3.0.4             php-composer                   
 spomky-labs/pki-framework              1.2.1             php-composer                   
 spomky-labs/pki-framework              1.6.0             php-composer                   
-sqlite-libs                            3.53.4-r0         apk                            
+sqlite-libs                            3.54.1-r0         apk                            
 sratom                                 0.6.20-r0         apk                            
 ssl_client                             1.37.0-r32        apk                            
 stable_deref_trait                     1.2.0             rust-crate                     
